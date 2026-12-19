@@ -327,3 +327,6 @@ Project ini dibuat untuk keperluan akademik / penelitian.
 - **Dataset:** [Roboflow - Aksara Ulu Rejang](https://app.roboflow.com)
 - **Framework:** [Streamlit](https://streamlit.io)
 - **Font:** Space Grotesk, Inter, JetBrains Mono
+## Catatan ukuran repo
+
+Repo ini cukup besar (~520 MB) karena berisi model/dataset. Untuk perubahan berikutnya, pertimbangkan Git LFS atau simpan bobot model di GitHub Releases.
